@@ -1,0 +1,825 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>磨菇麻花mv传媒视频_原创短视频影像制作_磨菇麻花传媒厂牌</title>
+<meta name="description" content="磨菇麻花mv传媒视频专注原创MV与短视频影像制作，提供创意策划、拍摄执行、后期调色与全平台分发，为品牌与音乐人打造有记忆点的高质影像内容。">
+<meta name="keywords" content="磨菇麻花mv传媒视频,磨菇麻花传媒,原创mv制作,短视频影像,影像厂牌">
+<meta name="author" content="磨菇麻花传媒">
+<link rel="canonical" href="https://www.mogumahua-mv.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="磨菇麻花mv传媒视频_原创短视频影像制作_磨菇麻花传媒厂牌">
+<meta property="og:description" content="磨菇麻花mv传媒视频专注原创MV与短视频影像制作，提供创意策划、拍摄执行、后期调色与全平台分发。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1200&q=70">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "磨菇麻花传媒",
+  "alternateName": "磨菇麻花mv传媒视频",
+  "url": "https://www.mogumahua-mv.example/",
+  "logo": "https://www.mogumahua-mv.example/logo.png",
+  "description": "磨菇麻花mv传媒视频是一家专注于原创MV、品牌短片与短视频影像制作的传媒厂牌。",
+  "foundingDate": "2019-06-18",
+  "areaServed": "中国大陆",
+  "sameAs": [
+    "https://www.example.com/mogumahua",
+    "https://www.example.com/mv-studio"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-deep:#1d4b48;
+  --brand-soft:#e6f1ef;
+  --accent:#e2703a;
+  --accent-soft:#fdece2;
+  --ink:#1b2422;
+  --ink-2:#4a5a57;
+  --line:#dfe7e5;
+  --bg:#f5f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,75,72,.08);
+  --shadow-hover:0 18px 44px rgba(29,75,72,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(.92rem,.35vw + .86rem,1.02rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.65rem,4.2vw,2.9rem);font-weight:800}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem);font-weight:800}
+h3{font-size:clamp(1.02rem,1.6vw,1.2rem);font-weight:700}
+p{margin:0 0 1em}
+.container{width:min(1140px,92vw);margin-inline:auto}
+
+/* 顶部进度条 */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:120;transition:width .1s linear}
+
+/* 头部 */
+header.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(245,248,247,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-deep);white-space:nowrap}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:800;flex:0 0 auto}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+nav.main-nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  width:42px;height:42px;cursor:pointer;color:var(--brand-deep);font-size:1.1rem;align-items:center;justify-content:center;
+}
+
+/* 首屏 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,var(--brand-soft) 0%,#f7fbfa 55%,var(--accent-soft) 100%);
+  padding:clamp(2.4rem,6vw,4.5rem) 0 clamp(2rem,5vw,3.5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:60vw;height:60vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(47,111,107,.14),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero-tag{display:inline-flex;align-items:center;gap:.4rem;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;font-size:.82rem;color:var(--brand-deep);margin-bottom:1rem;box-shadow:var(--shadow)}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(transparent 62%,var(--accent-soft) 62%)}
+.hero p.lead{color:var(--ink-2);max-width:36em}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.94rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .25s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,111,107,.28)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-deep);transform:translateY(-2px);box-shadow:0 12px 28px rgba(47,111,107,.36)}
+.btn-ghost{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);transform:translateY(-2px)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:var(--shadow-hover)}
+.hero-badge{
+  position:absolute;left:-8px;bottom:22px;background:var(--card);border-radius:14px;padding:.7rem 1rem;
+  box-shadow:var(--shadow);display:flex;gap:.7rem;align-items:center;max-width:78%;
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1.1rem}
+.hero-badge span{font-size:.78rem;color:var(--ink-2)}
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:30rem}
+.stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--brand-deep)}
+.stat span{font-size:.8rem;color:var(--ink-2)}
+
+/* 通用 section */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0}
+.section-head{max-width:52em;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head .eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--accent);margin-bottom:.5rem}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* 服务卡片 */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .22s,box-shadow .28s,border-color .22s;
+}
+.card:hover,.card:hover .card-icon{transform:translateY(-4px)}
+.card:hover{box-shadow:var(--shadow-hover);border-color:rgba(47,111,107,.35)}
+.card-icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-soft);color:var(--brand-deep);margin-bottom:.9rem;transition:transform .22s;
+}
+.card h3{margin-bottom:.4rem;color:var(--brand-deep)}
+.card p{color:var(--ink-2);font-size:.92rem;margin-bottom:0}
+
+/* 作品筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1.3rem}
+.work{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .28s;
+}
+.work:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.work-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--brand-soft)}
+.work-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.work:hover .work-media img{transform:scale(1.06)}
+.work-tag{
+  position:absolute;top:10px;left:10px;background:rgba(27,36,34,.78);color:#fff;font-size:.74rem;
+  padding:.2rem .7rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.work-body h3{margin:0;font-size:1.02rem}
+.work-body p{color:var(--ink-2);font-size:.88rem;margin:0}
+.work-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.work-meta small{color:var(--ink-2);font-size:.78rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:var(--accent-soft);color:#a8451a;
+  border:none;border-radius:999px;padding:.32rem .8rem;font-size:.8rem;cursor:pointer;font-weight:700;transition:.2s;
+}
+.like-btn:hover{transform:scale(1.06)}
+.like-btn.liked{background:var(--accent);color:#fff}
+.empty-tip{color:var(--ink-2);padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);text-align:center;display:none}
+
+/* 流程 */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1.1rem;counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:s;content:counter(s,decimal-leading-zero);
+  position:absolute;right:.7rem;top:.2rem;font-size:2.4rem;font-weight:800;color:var(--brand-soft);
+}
+.step h3{font-size:1rem;color:var(--brand-deep)}
+.step p{font-size:.88rem;color:var(--ink-2);margin:0;position:relative}
+
+/* 节点时间线 */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.5rem 2.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:4px;top:.55rem;width:16px;height:16px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand);
+}
+.timeline strong{display:block;color:var(--brand-deep);font-size:.98rem}
+.timeline span{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.timeline p{font-size:.9rem;color:var(--ink-2);margin:.25rem 0 0}
+
+/* 评价 */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:1.2rem}
+.quote{background:var(--card);border-left:4px solid var(--accent);border-radius:12px;padding:1.2rem 1.3rem;box-shadow:var(--shadow)}
+.quote p{font-size:.92rem;color:var(--ink);font-style:italic}
+.quote footer{font-size:.82rem;color:var(--ink-2);font-weight:700}
+
+/* FAQ */
+.faq{max-width:56rem}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin-bottom:.7rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq p{margin:.7rem 0 0;font-size:.9rem;color:var(--ink-2)}
+
+/* 侧栏 */
+.aside-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:1.4rem;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;box-shadow:var(--shadow)}
+.panel h3{color:var(--brand-deep);margin-bottom:.7rem}
+.tag-list{display:flex;flex-wrap:wrap;gap:.45rem}
+.tag-list .chip{font-size:.8rem;padding:.32rem .82rem}
+
+/* 联系 */
+.contact{background:linear-gradient(150deg,var(--brand-deep),var(--brand));color:#eef6f5;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:1.6rem;align-items:center}
+.contact h2{color:#fff}
+.contact p{color:rgba(255,255,255,.86)}
+.contact .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.contact .btn-ghost:hover,.contact .btn-ghost:focus-visible{background:rgba(255,255,255,.14);border-color:#fff}
+.contact-info{background:rgba(255,255,255,.1);border-radius:16px;padding:1.2rem 1.3rem}
+.contact-info dl{margin:0;display:grid;gap:.7rem}
+.contact-info dt{font-size:.76rem;letter-spacing:.1em;color:rgba(255,255,255,.7)}
+.contact-info dd{margin:0;font-weight:700}
+
+footer.site-footer{background:#16201f;color:#c9d6d4;padding:2.6rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1.6rem}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.86rem}
+.footer-grid a{color:#c9d6d4}
+.footer-grid a:hover,.footer-grid a:focus-visible{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#93a5a3;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+.totop{
+  position:fixed;right:clamp(12px,3vw,26px);bottom:clamp(14px,3vw,28px);width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow-hover);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:.28s;z-index:110;
+}
+.totop.show{opacity:1;visibility:visible;transform:none}
+.totop:hover{background:var(--brand-deep)}
+
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#16201f;color:#fff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:130;box-shadow:var(--shadow-hover);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid,.aside-grid,.contact{grid-template-columns:1fr}
+  .hero-media{order:-1}
+  .hero-badge{left:12px;bottom:12px}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.5rem 5vw 1rem;display:none;
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;gap:.2rem}
+  nav.main-nav a{padding:.65rem .9rem;border-radius:10px}
+  .stat-row{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .hero{text-align:left}
+  .footer-bottom{flex-direction:column}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="磨菇麻花mv传媒视频 首页">
+      <span class="logo-mark" aria-hidden="true">麻</span>
+      磨菇麻花mv传媒视频
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#services">制作服务</a></li>
+        <li><a href="#works">作品案例</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#story">品牌历程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">商务合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">原创影像厂牌 · 2019 年成立 · 全流程自制</span>
+        <h1 id="hero-title">磨菇麻花mv传媒视频：把每一段旋律，拍成<em>能被记住的画面</em></h1>
+        <p class="lead">磨菇麻花mv传媒视频是一支以音乐影像为核心的创作团队。从脚本立意、场地勘景、拍摄执行到后期调色与全平台分发，我们把 MV、品牌短片与短视频影像当作一件完整作品来对待——先想清楚它要对谁说话，再决定镜头怎么走。</p>
+        <p class="lead">成立七年，累计完成 460 余支影像成片，服务音乐人、独立厂牌、消费品牌与文旅项目。我们用克制的镜头语言，接住每一首歌里最容易被忽略的情绪。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看代表作品</a>
+          <button class="btn btn-ghost" id="copyLink" type="button">复制本页链接</button>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>460+</b><span>交付成片</span></div>
+          <div class="stat"><b>7 年</b><span>影像创作经验</span></div>
+          <div class="stat"><b>38 支</b><span>年度原创 MV</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1100&q=70" alt="磨菇麻花mv传媒视频团队在拍摄现场调试摄影机与灯光" width="1100" height="760" loading="eager">
+        <div class="hero-badge">
+          <strong>4K 全流程</strong>
+          <span>前期分镜 → 现场监看 → 后期调色<br>一体化影像交付</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服务 -->
+  <section id="services" aria-labelledby="services-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">MAIN SERVICES</span>
+        <h2 id="services-title">磨菇麻花mv传媒视频能替你做的四件事</h2>
+        <p>我们不按"拍摄时长"报价，而按影像要解决的问题来拆解工作。以下四类作品，是磨菇麻花mv传媒视频最常承接也最擅长的方向。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">♪</div>
+          <h3>音乐 MV 全案</h3>
+          <p>为独立音乐人、厂牌与歌手完成单曲 MV 的创意到交付。包含概念梳理、分镜脚本、演员与场景统筹、现场拍摄与后期精剪，成片按 16:9 与 9:16 双版本输出，适配长视频平台与短视频信息流。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">▶</div>
+          <h3>短视频系列影像</h3>
+          <p>面向品牌账号的竖屏内容线，一次拍摄、多次剪辑，形成可连续更新的视觉模板。我们擅长把产品卖点翻译成生活场景，让观众先看画面，再记住品牌。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">◈</div>
+          <h3>品牌形象短片</h3>
+          <p>用于官网首屏、招商路演与年度发布的 90 秒级品牌片。从企业气质提炼关键词，转化为可执行的镜头表，让抽象的品牌理念落到具体的人与物上。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">✎</div>
+          <h3>后期修复与调色</h3>
+          <p>承接外部拍摄素材的精剪、声音整理与调色。磨菇麻花mv传媒视频拥有独立的调色工作区与监听环境，可对多机位、多色温素材做统一影像基调。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品 -->
+  <section id="works" class="alt" aria-labelledby="works-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">SELECTED WORKS</span>
+        <h2 id="works-title">代表作品精选</h2>
+        <p>点击下方标签筛选不同类型的成片项目。每个项目都保留了真实的创作取舍，你可以看到磨菇麻花mv传媒视频在不同预算与题材下的影像判断。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true" type="button">全部</button>
+        <button class="chip" data-filter="mv" aria-pressed="false" type="button">音乐 MV</button>
+        <button class="chip" data-filter="brand" aria-pressed="false" type="button">品牌短片</button>
+        <button class="chip" data-filter="short" aria-pressed="false" type="button">短视频系列</button>
+        <button class="chip" data-filter="doc" aria-pressed="false" type="button">纪实质感</button>
+      </div>
+      <div class="work-grid" id="workGrid">
+        <article class="work" data-type="mv">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="音乐MV《雨季邮戳》在剧场舞台拍摄的演唱镜头" width="800" height="500" loading="lazy">
+            <span class="work-tag">音乐 MV</span>
+          </div>
+          <div class="work-body">
+            <h3>《雨季邮戳》单曲 MV</h3>
+            <p>以旧邮局与雨幕为视觉核心，用缓推长镜头完成三段情绪递进。三条机位同步，一次拍摄成型。</p>
+            <div class="work-meta">
+              <small>2026 · 4K · 03′52″</small>
+              <button class="like-btn" type="button" data-likes="128" aria-pressed="false">♡ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="brand">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=70" alt="城市天际线品牌形象短片的航拍开场画面" width="800" height="500" loading="lazy">
+            <span class="work-tag">品牌短片</span>
+          </div>
+          <div class="work-body">
+            <h3>某家居品牌年度形象片</h3>
+            <p>把"日常的安稳"拆成晨光、餐桌、夜灯三个段落，用自然光完成全片，避免过度打光带来的塑料感。</p>
+            <div class="work-meta">
+              <small>2026 · 4K · 01′30″</small>
+              <button class="like-btn" type="button" data-likes="96" aria-pressed="false">♡ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="short">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="竖屏短视频系列中人物出镜讲解产品的近景" width="800" height="500" loading="lazy">
+            <span class="work-tag">短视频系列</span>
+          </div>
+          <div class="work-body">
+            <h3>饮品账号竖屏内容线</h3>
+            <p>一次拍摄产出 12 条 9:16 成片，统一封面与字幕规范，让账号在信息流里形成稳定识别。</p>
+            <div class="work-meta">
+              <small>2025 · 竖屏 · 12 条</small>
+              <button class="like-btn" type="button" data-likes="74" aria-pressed="false">♡ <span>74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="doc">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="纪实质感影像中的清晨山谷与薄雾远景" width="800" height="500" loading="lazy">
+            <span class="work-tag">纪实质感</span>
+          </div>
+          <div class="work-body">
+            <h3>《山谷回声》音乐纪录短片</h3>
+            <p>跟随四位素人乐手在山间采录声音，手持跟拍与同期声为主，保留环境噪声作为情绪的一部分。</p>
+            <div class="work-meta">
+              <small>2025 · 4K · 08′14″</small>
+              <button class="like-btn" type="button" data-likes="152" aria-pressed="false">♡ <span>152</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="mv">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?auto=format&fit=crop&w=800&q=70" alt="MV拍摄中录音室的黑白键盘特写镜头" width="800" height="500" loading="lazy">
+            <span class="work-tag">音乐 MV</span>
+          </div>
+          <div class="work-body">
+            <h3>《凌晨三点的琴》</h3>
+            <p>录音棚内景单场景拍摄，靠镜头焦段与灯光比例变化制造时间流动，避免场景切换打断节奏。</p>
+            <div class="work-meta">
+              <small>2025 · 4K · 04′06″</small>
+              <button class="like-btn" type="button" data-likes="88" aria-pressed="false">♡ <span>88</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-type="brand">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="品牌团队在会议室讨论创意方案的工作场景" width="800" height="500" loading="lazy">
+            <span class="work-tag">品牌短片</span>
+          </div>
+          <div class="work-body">
+            <h3>科技团队招聘宣传影像</h3>
+            <p>用真实工位代替摆拍，让工程师自己讲项目。磨菇麻花mv传媒视频将其剪成 4 个版本，分别投放不同渠道。</p>
+            <div class="work-meta">
+              <small>2024 · 4K · 02′10″</small>
+              <button class="like-btn" type="button" data-likes="63" aria-pressed="false">♡ <span>63</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类下暂无作品，请切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">HOW WE WORK</span>
+        <h2 id="process-title">从一句旋律到一版成片：四步创作流程</h2>
+        <p>磨菇麻花mv传媒视频的流程并不复杂，但每一步都保留了充分沟通的余地。我们相信好的影像来自反复确认，而不是一气呵成的运气。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>创意对齐</h3>
+          <p>我们先听完整的音乐或听完品牌故事，再一起确定这支片子的"一句话主题"。这个阶段我们会输出一到两版创意方向，并对预算做透明拆分。</p>
+        </div>
+        <div class="step">
+          <h3>脚本与分镜</h3>
+          <p>把主题翻译成镜头表：景别、机位、动作、时长逐条列清。分镜会在拍摄前完成两轮修改，确保现场每一条指令都有依据。</p>
+        </div>
+        <div class="step">
+          <h3>拍摄执行</h3>
+          <p>现场按通告单推进，设置监看与回放环节。磨菇麻花mv传媒视频习惯当天复盘素材，发现缺口即刻补拍，减少后期压力。</p>
+        </div>
+        <div class="step">
+          <h3>后期与交付</h3>
+          <p>粗剪确认结构、精剪打磨节奏、调色统一影调、声音做分层处理。最终按渠道规格输出多版本，并附上字幕文件与封面图。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌历程 + 评价 -->
+  <section id="story" class="alt" aria-labelledby="story-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">OUR STORY</span>
+        <h2 id="story-title">磨菇麻花mv传媒视频的七年</h2>
+        <p>从一间二十平方米的剪辑室，到一个可以独立完成全流程的影像厂牌，我们一直在做同一件事：让影像替内容说话。</p>
+      </div>
+      <div class="aside-grid">
+        <div class="panel">
+          <ol class="timeline">
+            <li>
+              <span>2019</span>
+              <strong>三人小队成立</strong>
+              <p>最早只承接音乐人朋友的单曲 MV，设备是两台二手相机和一张借来的折叠桌。第一个项目拍完，我们决定把"音乐影像"作为长期方向。</p>
+            </li>
+            <li>
+              <span>2021</span>
+              <strong>建立独立调色与声音工作区</strong>
+              <p>开始自建后期环境，把调色与混音收回到内部完成。这一步让磨菇麻花mv传媒视频的成片质感有了稳定下限。</p>
+            </li>
+            <li>
+              <span>2023</span>
+              <strong>拓展品牌短片与竖屏内容线</strong>
+              <p>在音乐 MV 之外，团队承接品牌形象片与短视频系列拍摄，把叙事经验迁移到商业内容里。</p>
+            </li>
+            <li>
+              <span>2026</span>
+              <strong>累计交付 460 支成片</strong>
+              <p>年度完成 38 支原创 MV，服务范围覆盖多个城市。我们仍然保持小型核心团队，按项目招募自由创作者。</p>
+            </li>
+          </ol>
+        </div>
+        <aside class="panel">
+          <h3>客户与合作者说</h3>
+          <div class="quotes">
+            <blockquote class="quote">
+              <p>"他们第一次会议没有急着谈设备，而是问我这首歌想写给谁。成片出来那天，我觉得被理解的不只是歌。"</p>
+              <footer>— 独立音乐人 苏也</footer>
+            </blockquote>
+            <blockquote class="quote">
+              <p>"我们给了很紧的排期，磨菇麻花mv传媒视频把分镜拆得很细，现场几乎没有浪费 shoots，预算也控制在预期内。"</p>
+              <footer>— 某消费品品牌市场负责人</footer>
+            </blockquote>
+            <blockquote class="quote">
+              <p>"竖屏系列的模板设计得很实用，我们后续自己更新也能保持同一种视觉语气。"</p>
+              <footer>— 内容运营 林工</footer>
+            </blockquote>
+          </div>
+          <div class="tag-list" style="margin-top:1.2rem">
+            <span class="chip">音乐影像</span>
+            <span class="chip">品牌短片</span>
+            <span class="chip">竖屏内容</span>
+            <span class="chip">现场跟拍</span>
+            <span class="chip">后期调色</span>
+            <span class="chip">全流程制作</span>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于磨菇麻花mv传媒视频的常见问题</h2>
+        <p>以下是我们最常被问到的问题。如果你的情况比较特殊，也欢迎直接通过页面底部的联系方式沟通。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>一个完整的 MV 项目一般需要多长周期？</summary>
+          <p>从创意对齐到最终交付通常在四到六周。其中前期沟通与分镜约一周，拍摄一到两天，后期剪辑与调色两周左右。如果音乐尚未完成母带，需要预留额外时间做对位调整。</p>
+        </details>
+        <details>
+          <summary>可以只做后期，不参与拍摄吗？</summary>
+          <p>可以。磨菇麻花mv传媒视频承接外部素材的精剪、调色与声音整理。我们会先评估素材的利用率与画质基础，再给出可实现的成片预期，避免双方对结果产生偏差。</p>
+        </details>
+        <details>
+          <summary>是否支持竖屏与横屏同时交付？</summary>
+          <p>支持。我们在分镜阶段就会为两种画幅做构图预留，拍摄时保留足够的安全区。后期按 9:16 与 16:9 分别成片，字幕位置也会针对竖屏重新排布。</p>
+        </details>
+        <details>
+          <summary>异地拍摄如何协调场地与人员？</summary>
+          <p>团队可赴外地拍摄。我们会提前完成勘景资料收集与拍摄通告单，并协调当地灯光、器械与演员资源。项目期间的沟通以每日进度同步为原则，确保信息不滞后。</p>
+        </details>
+        <details>
+          <summary>成片版权归属如何约定？</summary>
+          <p>默认情况下，客户获得成片在商业渠道的使用权，磨菇麻花mv传媒视频保留在作品集与官方渠道展示的权利。如需买断或以其他方式授权，可在合同中单独约定。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系 -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="contact">
+        <div>
+          <span class="eyebrow" style="color:#ffd8c2">START A PROJECT</span>
+          <h2 id="contact-title">有想拍的影像？先从一次对话开始</h2>
+          <p>告诉我们你的音乐、产品或者那句一直没找到画面的想法。磨菇麻花mv传媒视频会在两个工作日内给出初步方向与预算区间，不收取前期咨询费用。</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" id="shareBtn" type="button" style="background:#fff;color:var(--brand-deep)">分享给朋友</button>
+            <a class="btn btn-ghost" href="#top">返回页面顶部</a>
+          </div>
+        </div>
+        <div class="contact-info">
+          <dl>
+            <div>
+              <dt>合作邮箱</dt>
+              <dd>hello@mogumahua-mv.example</dd>
+            </div>
+            <div>
+              <dt>工作时间</dt>
+              <dd>周一至周五 10:00 – 19:00</dd>
+            </div>
+            <div>
+              <dt>团队规模</dt>
+              <dd>核心 9 人 · 项目制协作</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>磨菇麻花mv传媒视频</h4>
+        <p style="font-size:.86rem;line-height:1.9">以音乐影像为核心的原创传媒厂牌，专注 MV、品牌短片与短视频影像的全流程制作。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#services">制作服务</a></li>
+          <li><a href="#works">作品案例</a></li>
+          <li><a href="#process">创作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务方向</h4>
+        <ul>
+          <li>音乐 MV 全案制作</li>
+          <li>品牌形象短片</li>
+          <li>竖屏短视频系列</li>
+          <li>后期调色与修复</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>邮箱：hello@mogumahua-mv.example</li>
+          <li>工作时段：10:00 – 19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 磨菇麻花mv传媒视频 · 保留所有权利</span>
+      <span>影像由磨菇麻花传媒团队原创制作</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕' : '☰';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰';
+    }
+  });
+
+  /* 滚动进度条与导航高亮、回到顶部 */
+  var progress = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+
+  function onScroll(){
+    var doc = document.documentElement;
+    var scrollTop = window.pageYOffset || doc.scrollTop;
+    var height = doc.scrollHeight - doc.clientHeight;
+    progress.style.width = (height > 0 ? (scrollTop / height) * 100 : 0) + '%';
+
+    if(scrollTop > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop - 140 <= scrollTop){ current = sec; }
+    });
+    navLinks.forEach(function(a){
+      var isActive = current && a.getAttribute('href') === '#' + current.id;
+      a.classList.toggle('active', isActive);
+    });
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 作品筛选 */
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var works = Array.prototype.slice.call(document.querySelectorAll('#workGrid .work'));
+  var emptyTip = document.getElementById('emptyTip');
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var f = btn.getAttribute('data-filter');
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed', b === btn ? 'true' : 'false'); });
+      var count = 0;
+      works.forEach(function(w){
+        var match = (f === 'all' || w.getAttribute('data-type') === f);
+        w.style.display = match ? '' : 'none';
+        if(match) count++;
+      });
+      emptyTip.style.display = count === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var num = liked ? base + 1 : base;
+      btn.querySelector('span').textContent = num;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      toast(liked ? '已点赞，感谢支持磨菇麻花mv传媒视频' : '已取消点赞');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+    catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'磨菇麻花mv传媒视频', text:'原创 MV 与短视频影像制作', url:url})
+        .catch(function(){});
+    } else {
+      toast('可复制本页链接分享给朋友');
+    }
+  });
+})();
+</script>
+</body>
+</html>
